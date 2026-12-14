@@ -1,0 +1,2 @@
+# Revisão consolidada (modelo, ainda não executado)
+No modo Plan, confronte o MVP com tests/aceitacao.md. Registre resultados observados; não declare defeitos sem reproduzir. Corrija apenas falhas confirmadas: persistência e duplicidade, autorização/RLS, conversão idempotente, responsividade, acessibilidade, métricas e mensagens de erro. Preserve dados e funcionalidades existentes. Não exponha segredos nem afrouxe políticas. Reexecute testes de regressão e apresente evidências, riscos residuais e passos manuais. Não publique automaticamente.
